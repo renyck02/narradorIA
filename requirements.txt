@@ -1,0 +1,10 @@
+transformers
+torch
+torchvision
+opencv-python
+pillow
+gradio
+soundfile
+scipy
+numpy
+mss
